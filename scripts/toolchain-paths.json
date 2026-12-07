@@ -1,0 +1,25 @@
+{
+  "toolchains_root_relative": "../Toolchains",
+  "flutter": {
+    "version": "3.50.2",
+    "channel": "stable",
+    "host": "linux-x64",
+    "path": "flutter/flutter-3.50.2-linux-x64",
+    "source": "https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.50.2-stable.tar.xz",
+    "sha256": "7a625ddf6a3370342e36e9a8b81092150f02455457ba81a17286e1ad0fd71462"
+  },
+  "jdk": {
+    "version": "17.0.20.1+1",
+    "vendor": "temurin",
+    "path": "jdk/temurin-17.0.20.1+1-linux-x64"
+  },
+  "android_sdk": {
+    "path": "android-sdk/sdk-linux-x64",
+    "compile_sdk": 36,
+    "build_tools": "36.0.0",
+    "ndk": "27.2.12479018"
+  },
+  "caches": {
+    "pub_cache": "caches/pub"
+  }
+}
